@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Updates — Lux Protocol</title>
+<meta name="description" content="GitHub activity and weekly progress updates from the Lux Protocol Aerial Matrix team.">
+<link rel="icon" href="assets/logos/LP_favicon.svg">
+<script>try{var t=localStorage.getItem('lp-theme')||(matchMedia('(prefers-color-scheme:light)').matches?'light':'dark');document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<nav aria-label="Main"><div class="nav">
+<a class="brand" href="index.html" aria-label="Lux Protocol home"><span class="mark"></span><span class="name">Lux Protocol<small>Illuminating the Future</small></span></a>
+<div class="links" id="links"><a href="index.html">Home</a><a href="aerial-matrix.html">Aerial Matrix</a><a href="documentation.html">Documentation</a><a href="updates.html" aria-current="page">Updates</a></div>
+<button class="ib" id="theme" title="Toggle light/dark theme" aria-label="Toggle light/dark theme">◐</button><button class="ib" id="menu" aria-label="Menu" aria-expanded="false">☰</button></div></nav>
+<header class="phead"><span class="eyebrow">Updates</span><h1>Build <span>progress</span></h1>
+<p class="lead">Live activity from our GitHub organization, plus progress updates from every subsystem team.</p>
+<div class="chips"><a href="#github">GitHub metrics</a><a href="#blog">Blog</a></div></header>
+
+<section id="github" class="rv"><span class="eyebrow">GitHub metrics</span><h2>Build activity</h2><p class="lead">Pulled from the LuxProtocol GitHub organization and refreshed every few minutes.</p>
+<div class="stats" id="stats"></div>
+<div class="gh"><div class="card"><h3>● Latest commits</h3><div id="commits">Loading…</div></div><div class="card"><h3>◆ Contributors</h3><div class="cons" id="cons"></div></div><div class="card"><h3>▲ Active repositories</h3><div id="repos"></div></div></div></section>
+
+<section id="blog" class="rv"><span class="eyebrow">Blog</span><h2>Progress updates</h2><p class="lead">Weekly updates from every subsystem team.</p>
+<div class="posts" id="blogList"><div class="empty">Loading updates…</div></div><article class="card" id="post" hidden></article></section>
+<footer>© <span id="yr"></span> Lux Protocol · Illuminating the Future · MIT License · <a class="orgLink" target="_blank" rel="noopener">GitHub</a></footer>
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js" defer></script>
+<script src="assets/js/site.js" defer></script>
+<script src="assets/js/updates.js" defer></script>
+</body>
+</html>
